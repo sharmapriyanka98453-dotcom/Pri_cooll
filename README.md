@@ -1,22 +1,112 @@
-# Hi This is Pri_!!!! 
-A collection of projects, experiments , and ideas while learning and exploring technology.
-# 💫 About Me:
-### About Me<br>- 🔭 **Focus:** Building AI/ML prototypes & clean backend APIs<br>- 🌱 **Learning:** Deep Learning, DBMS Internals & System Design<br>- 🧠 **DSA:** Consistent problem-solver on LeetCode (`priyanka_cipher`)<br>- 📫 **Connect:** [LinkedIn](https://linkedin.com/in/priyanka-sharma-73496538a)<br>• [LeetCode](https://leetcode.com/u/Null_Vortex/)<br>
+
+
+👩‍💻 Hi, I'm Priyanka Sharma!
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020024,50:090979,100:00D4FF&height=220&section=header&text=PRIYANKA%20SHARMA&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Computer%20Science%20%7C%20AI%2FML%20%7C%20Software%20Development&descSize=17&descAlignY=58" width="100%"/>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=800&lines=Aspiring+Computer+Science+Engineer;AI%2FML+Explorer+%7C+Future+AI+Engineer;Building+Intelligent+%26+Meaningful+Projects;Learning+DSA+One+Problem+At+A+Time;Turning+Ideas+Into+Code+%F0%9F%9A%80" alt="Typing Animation"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/AI%20%7C%20ML-Explorer-00D4FF?style=for-the-badge&logo=artificial-intelligence&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Computer%20Science-Student-7B68EE?style=for-the-badge&logo=academia&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Open%20To-Learning%20%26%20Collaboration-00C853?style=for-the-badge"/>
+</p>
+
+✨ About Me
+I'm a Computer Science student exploring the exciting world of Artificial Intelligence, Machine Learning, and Software Development.
+
+I believe in learning by building, solving problems, and continuously improving my technical skills.
+
+🔭 Focus: AI/ML Projects, Intelligent Applications & Backend Development
+
+🌱 Currently Learning: Machine Learning, Deep Learning, DBMS & System Design
+
+🧠 Problem Solving: Data Structures & Algorithms using Java
+
+💻 Interests: Artificial Intelligence, Software Engineering & Data Analytics
+
+🚀 Goal: Build impactful technology that solves real-world problems
+
+🤝 Open To: Learning opportunities, collaborative projects & tech communities
+
+📫 Connect: LinkedIn
+
+🛠️ Tech Stack & Tools
+💻 Programming Languages
+<p>
+<img src="https://skillicons.dev/icons?i=java,cpp,python"/>
+</p>
+
+🌐 Web Development
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,angular,react,ts"/>
+</p>
+
+🤖 AI / ML & Data Science
+<p>
+<img src="https://skillicons.dev/icons?i=python,numpy,pandas,sklearn"/>
+</p>
+
+🗄️ Databases
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,sqlite,oracle"/>
+</p>
+
+☁️ Cloud, Development & Tools
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,aws,cloudflare,figma"/>
+</p>
+
+🚀 Featured Projects
+<p align="center">
+  <img src="https://img.shields.io/badge/Projects-AI%20%7C%20ML%20%7C%20Software%20Development-00D4FF?style=for-the-badge"/>
+</p>
 
 
 
+🧠 DSA & Problem Solving
+<p align="center">
+  <a href="https://leetcode.com/u/Null_Vortex/">
+    <img src="https://img.shields.io/badge/LeetCode-Problem%20Solver-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+  </a>
+</p>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://linkedin.com/in/priyanka-sharma-73496538a) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@TechLife with pri) [![Codepen](https://img.shields.io/badge/Codepen-000000?logo=codepen&logoColor=white)](https://codepen.io/https://www.youtube.com/@PriyankaSharma-t1b7p) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Priyanka Sharma) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sharmapriyanka98453@gmail.com) 
+Consistently learning algorithms, improving problem-solving skills, and strengthening my programming fundamentals.
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue) ![Storybook](https://img.shields.io/badge/-Storybook-FF4785?style=for-the-badge&logo=storybook&logoColor=white) ![Adobe Creative Cloud](https://img.shields.io/badge/Adobe%20Creative%20Cloud-DA1F26.svg?style=for-the-badge&logo=Adobe%20Creative%20Cloud&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Priyanka sharma&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=Priyanka sharma&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Priyanka sharma&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+📊 GitHub Analytics
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" height="165"/>
+</p>
 
----
-[![](https://komarev.com/ghpvc/?username=Priyanka sharma&icon=0&color=0)](https://visitcount.itsvg.in)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
+</p>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+🌐 Connect With Me
+<p align="center">
+  <a href="https://linkedin.com/in/priyanka-sharma-73496538a">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin"/>
+  </a>
+  <a href="https://leetcode.com/u/Null_Vortex/">
+    <img src="https://img.shields.io/badge/LeetCode-Follow-FFA116?style=for-the-badge&logo=leetcode"/>
+  </a>
+  <a href="mailto:sharmapriyanka98453@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail"/>
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:090979,100:020024&height=120&section=footer"/>
+</p>
+
+<h3 align="center">💫 Learn. Build. Innovate. Repeat.</h3>
+<h4 align="center">Building my future, one line of code at a time. 🚀</h4>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=for-the-badge&color=00D4FF"/>
+</p>
+
+
+
